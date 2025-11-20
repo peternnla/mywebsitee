@@ -1,0 +1,39 @@
+-----PROVINCES-----
+
+SOUTH PROVINCE
+Located in the southern region of Paldea is Paldea's largest city. The city is surrounded by a large river basin that splits into three smaller rivers that head out to Paldea's seas. The region is mostly grassy with several small ponds and beaches, as well as a cave. To the southwest is an an agricultural zone with a large olive orchard, and an elevated area, accessible via a large cavern, containing the top of a large waterfall and a leaning watchtower that stands in a pond. To the southeast is an area with rocky terrain, a small region covered in wetlands, and a hidden beach. The southern sea is mostly empty aside from a sandbar and a couple tiny islets.
+
+EAST PROVINCE
+Located in the eastern region of Paldea are two towns and a major city known for its striking skyline. The region contains several small rivers and a few ponds and beaches, and is divided between a grassy plains, a rocky mining zone, and a small forest. The eastern sea is mostly empty aside from a sandbar and two small islands.
+
+WEST PROVINCE
+Located in the western region of Paldea is a city, a town, and a port. The region is mostly hilly and contains a few small rivers as well as a couple ponds and beaches. In the center of the region is a large desert located just south of a cavernous overhanging rock formation supported by massive natural pillars. The western sea contains a few areas with large outcrops and protrusions as well as smaller rocky islets.
+
+NORHT PROVINCE
+Located in the northern region of Paldea is a single town located on a snowy mountain. The mountain is the tallest in the Paldea region and features a hand-shaped cliff. South of the mountain is a route connecting the east to the west that cuts through caves in the mountain range. To the west is a large lake known for its massive waterfalls, and a sparsely wooded nature trail. To the east is a rugged region containing a bamboo grove, some notable waterfalls, and several ponds, including a large pond marked by three watchtowers. The northern sea is known for its rock pillars in the northwest, and also contains some sandbars and rocky islets in the north and northeast.
+
+-----GYM LEADERS-----
+
+KATY
+The sweet and cheerful Gym Leader of Cortondo, who is also a popular pastry chef.
+
+BRASSIUS
+An eccentric, serious artist from Artazon known for his sculptures, particularly those of Sunflora.
+
+IONO
+The flashy Gym Leader of Levincia who works as a popular streamer and influencer, hosting the "Iono Zone."
+
+KOFU
+A jolly and energetic merchant from Cascarrafa who is often seen worrying about fresh ingredients for his restaurant.
+
+LARRY
+The "average" Gym Leader of Medali who is a tired-looking, overworked salaryman. He later doubles as an Elite Four member, specializing in Flying-type Pokémon.
+
+RYME
+The Montenevera Gym Leader who is also a famous rapper. Her battles are unique double battles fought on a stage.
+
+TULIP
+A glamorous Gym Leader of Alfornada who is also a top-tier makeup artist and beauty influencer.
+
+GRUSHA
+The Gym Leader of Glaseado, a former professional snowboarder whose cool demeanor and sharp fashion sense contrast with his chilly type specialty.
